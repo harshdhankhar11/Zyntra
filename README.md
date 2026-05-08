@@ -1,4 +1,4 @@
-# Zyvarin Social - Multi-Platform Social Media Scheduler
+# Zyntra(Zyvarin Social) - Multi-Platform Social Media Scheduler
 
 A comprehensive web application for scheduling, composing, and publishing content across multiple social media platforms with intelligent AI-powered suggestions and analytics.
 
